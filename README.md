@@ -1,9 +1,25 @@
 # 🧮 Calculator Project
 
+**▶ Try it live:** [parshvigoyal.github.io/Calculator](https://parshvigoyal.github.io/Calculator/)
+
+
 Hi there 👋✨  
 
 This is my **very first web development project** built using **HTML** and **CSS** 💻🌸  
 I created this calculator project to practice frontend basics, improve my design skills, and understand how websites are structured and styled 🚀
+
+---
+
+## ✨ Latest update
+
+The calculator now actually calculates! 🎉
+
+- ➕ Add, subtract, multiply, divide, percent and ± with the correct order of operations
+- 🔒 Uses its own small parser instead of `eval`, so it's safe
+- ⌨️ Full keyboard support (numbers, operators, Enter, Backspace, Esc)
+- 🧾 History of the last 20 results; tap one to reuse it
+- ⚠️ Clear messages like "Can't divide by zero"
+- 🌌 New galaxy look that works on phones
 
 ---
 

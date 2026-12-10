@@ -1,30 +1,39 @@
-#Calculator{
-  border : 1px solid rgb(193, 147, 147);
-  border-radius: 5px;
-  width: 200px;
-
-
-}
-
-
-#display{
-
-  margin: 10px;
-  width : 85%;
-  font-size: 25px;
-}
-
-.button-container{
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-
-
-.button{
-  width : 45px;
-  height:45px;
-  margin : 3px;
-
-}
+:root{--ink:#04050c;--panel:#0b0d1f;--panel2:#121530;--line:#2a2f57;--paper:#eef0ff;--muted:#9ba1c4;--nebula:#b49bff;--aurora:#7af0d2;--pink:#ff8fc8;--danger:#ff7a8a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{background:radial-gradient(900px 500px at 10% -10%,rgba(180,155,255,.18),transparent 60%),radial-gradient(700px 500px at 110% 110%,rgba(122,240,210,.12),transparent 60%),var(--ink);color:var(--paper);font:16px/1.5 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,64px) 16px 32px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--aurora);outline-offset:2px}
+h1{font-weight:800;letter-spacing:-.02em;font-size:clamp(30px,6vw,40px);line-height:1.1}
+.sub{color:var(--muted);margin-top:6px}
+.card{width:min(560px,100%);background:linear-gradient(180deg,rgba(18,21,48,.9),rgba(11,13,31,.92));border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,28px);box-shadow:0 30px 80px -40px rgba(0,0,0,.8);margin-top:24px}
+.foot{margin-top:auto;padding-top:32px;color:var(--muted);font-size:13px;text-align:center}
+.foot a{color:var(--nebula);text-decoration:none;font-weight:600}
+.foot a:hover{text-decoration:underline}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1px 1px at 12% 20%,#fff8,transparent),radial-gradient(1px 1px at 80% 12%,#fff6,transparent),radial-gradient(1.5px 1.5px at 60% 70%,#b49bff99,transparent),radial-gradient(1px 1px at 30% 85%,#7af0d277,transparent),radial-gradient(1px 1px at 92% 60%,#fff5,transparent),radial-gradient(1px 1px at 45% 40%,#fff4,transparent)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* calculator */
+header{text-align:center}
+.calc{width:min(380px,100%)}
+.screen{background:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-align:right;margin-bottom:16px;min-height:104px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.expr{font:500 15px/1.4 "JetBrains Mono",ui-monospace,monospace;color:var(--muted);white-space:nowrap;overflow:hidden;display:flex;justify-content:flex-end}
+.result{font:700 clamp(30px,9vw,42px)/1.15 "JetBrains Mono",ui-monospace,monospace;overflow-wrap:anywhere;transition:color .15s}
+.result.err{color:var(--danger);font-size:22px}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.keys button{height:62px;border-radius:16px;border:1px solid var(--line);background:var(--panel2);font:600 22px/1 "JetBrains Mono",ui-monospace,monospace;transition:transform .06s,filter .15s}
+.keys button:hover{filter:brightness(1.2)}
+.keys button:active,.keys button.press{transform:scale(.95)}
+.keys .fn{color:var(--aurora);font-size:18px}
+.keys .op{color:var(--nebula);font-size:26px}
+.keys .op.on{background:var(--nebula);color:var(--ink)}
+.keys .eq{background:linear-gradient(135deg,var(--nebula),var(--pink));color:var(--ink);border:0;font-size:28px}
+.history{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.history summary{cursor:pointer;color:var(--muted);font-weight:600;font-size:14px}
+.history ul{list-style:none;padding:0;margin-top:8px;max-height:200px;overflow:auto}
+.history li button{width:100%;text-align:right;background:none;border:0;padding:8px 6px;border-radius:8px;font:500 14px/1.4 "JetBrains Mono",monospace;color:var(--muted)}
+.history li button b{color:var(--paper);display:block;font-size:16px}
+.history li button:hover{background:var(--panel2)}
+.history .none{color:var(--muted);font-size:14px;padding:8px 0}
+.clear-h{background:none;border:0;color:var(--muted);font-size:13px;margin-top:6px}
+.clear-h:hover{color:var(--pink)}

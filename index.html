@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator by Parshvi Goyal</title>
+  <meta name="description" content="A safe, keyboard-friendly calculator with history. Built with HTML, CSS and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header><h1>Calculator</h1><p class="sub">Type with your keyboard or tap the keys.</p></header>
+  <main class="card calc">
+    <div class="screen">
+      <div class="expr" id="expr" aria-label="Expression">&nbsp;</div>
+      <output class="result" id="result" aria-live="polite">0</output>
+    </div>
+    <div class="keys" id="keys">
+      <button data-k="C" class="fn">AC</button>
+      <button data-k="Backspace" class="fn" aria-label="Delete">⌫</button>
+      <button data-k="%" class="fn">%</button>
+      <button data-k="/" class="op" aria-label="Divide">÷</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <button data-k="*" class="op" aria-label="Multiply">×</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button data-k="-" class="op" aria-label="Minus">−</button>
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button data-k="+" class="op" aria-label="Plus">+</button>
+      <button data-k="±" class="fn" aria-label="Change sign">±</button>
+      <button data-k="0">0</button>
+      <button data-k=".">.</button>
+      <button data-k="=" class="eq" aria-label="Equals">=</button>
+    </div>
+    <details class="history" id="history-wrap">
+      <summary>History <span id="hcount"></span></summary>
+      <ul id="history"></ul>
+      <button class="clear-h" id="clear-h" type="button">Clear history</button>
+    </details>
+  </main>
+  <p class="foot">A mini project by Parshvi Goyal · <a href="https://github.com/parshvigoyal/Calculator">Source</a> · <a href="https://parshvigoyal.github.io/parshvi-portfolio/">Portfolio</a></p>
+  <script src="calculator.js"></script>
+</body>
+</html>
