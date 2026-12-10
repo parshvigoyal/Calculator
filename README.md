@@ -1,78 +1,55 @@
-# 🧮 Calculator Project
+# 🧮 Calculator
 
 **▶ Try it live:** [parshvigoyal.github.io/Calculator](https://parshvigoyal.github.io/Calculator/)
 
-
-Hi there 👋✨  
-
-This is my **very first web development project** built using **HTML** and **CSS** 💻🌸  
-I created this calculator project to practice frontend basics, improve my design skills, and understand how websites are structured and styled 🚀
+A calculator that runs in the browser, built with **HTML, CSS and JavaScript**. It started as my very first web project (just the layout in HTML and CSS) and now actually calculates, safely and with the keyboard.
 
 ---
 
-## ✨ Latest update
-
-The calculator now actually calculates! 🎉
+## ✨ Features
 
 - ➕ Add, subtract, multiply, divide, percent and ± with the correct order of operations
-- 🔒 Uses its own small parser instead of `eval`, so it's safe
-- ⌨️ Full keyboard support (numbers, operators, Enter, Backspace, Esc)
+- 🔒 Its own small parser instead of `eval`, so typed input can't run code
+- ⌨️ Full keyboard support: numbers, operators, Enter, Backspace and Esc
+- 👀 A live preview of the result while you type
 - 🧾 History of the last 20 results; tap one to reuse it
 - ⚠️ Clear messages like "Can't divide by zero"
-- 🌌 New galaxy look that works on phones
+- 📱 Galaxy-themed design that works on phones
 
 ---
 
-# 🌟 About The Project
+## 🛠 Tech Stack
 
-This is a simple and responsive calculator interface designed with a clean and modern UI 🎨✨  
-
-Through this project, I learned:
-
-- 🏗 HTML page structure  
-- 🎨 CSS styling and layouts  
-- 🔘 Button and container design  
-- 📱 Responsive alignment techniques  
-- 🌐 Basic Git & GitHub workflow  
-- 💡 How frontend projects are organized  
-
-Even though it is a beginner project, it helped me build a strong foundation in web development 💪💻
+- 🌐 HTML5
+- 🎨 CSS3 (grid layout)
+- ⚡ JavaScript (no libraries)
 
 ---
 
-# 🛠 Tech Stack
+## 🗂 Project structure
 
-- 🌐 HTML5  
-- 🎨 CSS3  
+```
+index.html        the calculator page
+calculator.css    styles
+calculator.js     parser, evaluation, keyboard handling and history
+calculator.html   redirects to index.html (old link)
+```
 
----
+## ▶️ Run it locally
 
-# ✨ Features
-
-✅ Clean calculator UI  
-✅ Responsive button layout  
-✅ Modern design styling  
-✅ Beginner-friendly project structure  
-✅ Easy to understand code  
+Download or clone the repo and open `index.html` in your browser.
 
 ---
 
-# 📚 Learning Journey
+## 📚 What I learned
 
-This project marks the beginning of my web development journey 🌱✨  
-
-I’m excited to keep learning new technologies, building creative projects, and improving my frontend development skills 🚀🔥
-
-More projects coming soon 💫
+- 🏗 Structuring a page with HTML and laying out a keypad with CSS grid
+- 🧠 Writing a small expression parser that respects operator precedence
+- ⌨️ Handling keyboard and click events with the same code path
+- 💾 Keeping state (the expression and history) in JavaScript and rendering it
 
 ---
 
-# 👩‍💻 Author
+## 👩‍💻 Author
 
-### 🌸 Parshvi Goyal
-
-🔗 GitHub Profile:  
-https://github.com/parshvigoyal
-
-📂 Project Repository:  
-https://github.com/parshvigoyal/Calculator
+**Parshvi Goyal** · [Portfolio](https://parshvigoyal.github.io/parshvi-portfolio/) · [GitHub](https://github.com/parshvigoyal)
